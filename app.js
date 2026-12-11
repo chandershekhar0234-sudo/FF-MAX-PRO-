@@ -1,0 +1,6 @@
+const tabs=[...document.querySelectorAll(".tab")], panels=[...document.querySelectorAll(".panel")];
+tabs.forEach(btn=>btn.addEventListener("click",()=>{tabs.forEach(x=>x.classList.toggle("active",x===btn));panels.forEach(p=>p.classList.toggle("active",p.id===btn.dataset.tab));}));
+const inputs=[...document.querySelectorAll(".fields input")], saved=document.getElementById("saved");
+try{const old=JSON.parse(localStorage.getItem("ffmaxpro-settings")||"null");if(old)inputs.forEach((el,i)=>{if(old[i]!==undefined)el.value=old[i]})}catch(e){}
+document.getElementById("save").addEventListener("click",()=>{const values=inputs.map(x=>Math.max(0,Math.min(200,Number(x.value)||0)));inputs.forEach((x,i)=>x.value=values[i]);try{localStorage.setItem("ffmaxpro-settings",JSON.stringify(values));saved.textContent="आपकी sensitivity values सेव हो गईं।"}catch(e){saved.textContent="इस ब्राउज़र में सेव नहीं हो पाया।"}});
+if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));

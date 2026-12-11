@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>FF MAX PRO</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="logo">FF</div>
+    <div><p class="eyebrow">GAMING COMPANION</p><h1>FF MAX PRO</h1><p class="sub">Practice smarter. Play better.</p></div>
+  </header>
+  <main>
+    <section class="notice"><strong>ध्यान दें:</strong> यह ट्रेनिंग और सेटिंग्स गाइड है। यह hack, auto-headshot, macro या game files में बदलाव नहीं करता।</section>
+    <nav class="tabs" aria-label="Guides">
+      <button class="tab active" data-tab="training">Headshot ट्रेनिंग</button>
+      <button class="tab" data-tab="dpi">DPI गाइड</button>
+      <button class="tab" data-tab="sensitivity">Sensitivity</button>
+      <button class="tab" data-tab="gaming">Gaming सेटिंग्स</button>
+    </nav>
+    <section id="training" class="panel active">
+      <h2>🎯 Headshot Training Guide</h2>
+      <ol>
+        <li>Training Ground में पहले खड़े target पर aim अभ्यास करो।</li>
+        <li>Crosshair को गर्दन/ऊपरी छाती के पास रखकर हल्का ऊपर drag करो।</li>
+        <li>एक बार में 10–15 मिनट अभ्यास करो; जल्दबाज़ी में लगातार fire न करो।</li>
+        <li>Desert Eagle के लिए single tap और हर shot के बीच छोटा विराम रखो।</li>
+        <li>हर मैच के बाद देखें कि aim सिर के ऊपर जा रहा है या नीचे। उसी हिसाब से sensitivity थोड़ा बदलो।</li>
+      </ol>
+      <p class="tip">टिप: लगातार sensitivity बदलने के बजाय एक सेटिंग पर कुछ मैच अभ्यास करो।</p>
+    </section>
+    <section id="dpi" class="panel">
+      <h2>📱 DPI Guide</h2>
+      <p>DPI/Smallest width बदलना हर फोन पर अलग असर डाल सकता है। ज्यादा DPI से स्क्रीन के तत्व छोटे हो सकते हैं; इससे अपने-आप headshot नहीं लगते।</p>
+      <ul>
+        <li>पहले फोन की मौजूदा सेटिंग लिख लो।</li>
+        <li>बदलाव करना जरूरी न हो तो default DPI रहने दो।</li>
+        <li>अगर बदलो, तो छोटा बदलाव करके UI और touch आराम से जांचो।</li>
+        <li>समस्या आए तो पहले वाली value वापस कर दो।</li>
+      </ul>
+      <p class="tip">Developer options में अनजान विकल्प न बदलें।</p>
+    </section>
+    <section id="sensitivity" class="panel">
+      <h2>🎮 Custom Sensitivity</h2>
+      <p>नीचे अपनी पसंद की शुरुआती values नोट करो। ये केवल practice starting points हैं—हर फोन और खिलाड़ी के लिए अलग होंगी।</p>
+      <div class="fields">
+        <label>General <input type="number" min="0" max="200" value="95"></label>
+        <label>Red Dot <input type="number" min="0" max="200" value="90"></label>
+        <label>2x Scope <input type="number" min="0" max="200" value="85"></label>
+        <label>4x Scope <input type="number" min="0" max="200" value="80"></label>
+        <label>Sniper Scope <input type="number" min="0" max="200" value="50"></label>
+        <label>Free Look <input type="number" min="0" max="200" value="75"></label>
+      </div>
+      <button id="save" class="primary">मेरी values सेव करें</button>
+      <p id="saved" class="tip" aria-live="polite">सेव करने पर values इसी डिवाइस के ब्राउज़र में रहेंगी।</p>
+    </section>
+    <section id="gaming" class="panel">
+      <h2>⚙️ Gaming Settings</h2>
+      <ul>
+        <li>गेम खेलने से पहले background में चल रहे भारी apps बंद करो।</li>
+        <li>फोन में पर्याप्त खाली storage रखो और गेम/सिस्टम अपडेट आधिकारिक स्रोत से करो।</li>
+        <li>फोन गरम हो तो थोड़ा break दो; charging के दौरान लंबे समय तक खेलने से बचो।</li>
+        <li>Graphics को Smooth/Standard से शुरू करो; lag हो तो graphics कम करके test करो।</li>
+        <li>Stable internet connection और आरामदायक HUD layout चुनो।</li>
+      </ul>
+      <p class="tip">कोई भी सेटिंग हर डिवाइस पर समान परिणाम नहीं देती।</p>
+    </section>
+  </main>
+  <footer>FF MAX PRO • Unofficial training guide</footer>
+  <script src="app.js"></script>
+</body>
+</html>
